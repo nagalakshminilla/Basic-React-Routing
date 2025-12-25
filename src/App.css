@@ -1,0 +1,93 @@
+#root {
+  max-width: 100%;
+  min-height: 100vh;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+/* Page container styles */
+.page-container {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+.content, .not-found-content {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+  padding: 3rem;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-top: 1rem;
+}
+
+/* Headings */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+}
+
+h2 {
+  color: #34495e;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Loading and Error states */
+.loading, .error {
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 3rem;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.loading {
+  color: #3498db;
+}
+
+.error {
+  color: #e74c3c;
+  border-left: 4px solid #e74c3c;
+}
+
+/* 404 Page specific */
+.not-found-content h1 {
+  color: #e74c3c;
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.not-found-content p {
+  font-size: 1.3rem;
+  color: #34495e;
+  margin-bottom: 2rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 1rem;
+  }
+  
+  .content, .not-found-content {
+    padding: 2rem 1rem;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+}
